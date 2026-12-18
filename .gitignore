@@ -1,0 +1,9 @@
+.DS_Store
+__MACOSX/
+# Android Studio / Gradle
+.idea/
+*.iml
+.gradle/
+build/
+local.properties
+*.apk
